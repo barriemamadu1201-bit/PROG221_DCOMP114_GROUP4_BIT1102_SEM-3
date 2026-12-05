@@ -1,0 +1,105 @@
+
+--- 2026-11-26 11:31:50 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2515, in _refresh_current
+    page.refresh()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 1423, in refresh
+    self.load_batches(); self.on_patient()
+                         ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 1431, in on_patient
+    self.suggest_dose()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 1449, in suggest_dose
+    given = [int(h["dose"]) for h in self.hist if h["vaccine"] == name and h["dose"] is not None]
+             ~~~^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1/1'
+
+--- 2026-11-26 11:34:21 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 1463, in record
+    if any(h["vaccine"] == vname and h["dose"] is not None and int(h["dose"]) == dose for h in self.hist):
+       ^^^
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 1463, in <genexpr>
+    if any(h["vaccine"] == vname and h["dose"] is not None and int(h["dose"]) == dose for h in self.hist):
+                                                               ~~~^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1/1'
+
+--- 2026-11-26 11:36:48 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2515, in _refresh_current
+    page.refresh()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 1423, in refresh
+    self.load_batches(); self.on_patient()
+                         ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 1431, in on_patient
+    self.suggest_dose()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 1449, in suggest_dose
+    given = [int(h["dose"]) for h in self.hist if h["vaccine"] == name and h["dose"] is not None]
+             ~~~^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1/1'
+
+--- 2026-11-26 16:16:00 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2554, in _tick
+    def _tick(self):
+    
+KeyboardInterrupt
+
+--- 2026-11-26 18:04:50 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2554, in _tick
+    def _tick(self):
+    
+KeyboardInterrupt
+
+--- 2026-11-26 18:29:28 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2557, in _tick
+    def install_crash_guard():
+    
+KeyboardInterrupt
+
+--- 2026-11-27 19:48:15 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2715, in _tick
+    def _tick(self):
+    
+KeyboardInterrupt
+
+--- 2026-12-03 10:41:05 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2757, in _tick
+    def _tick(self):
+    
+KeyboardInterrupt
+
+--- 2026-12-03 11:37:16 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2756, in _tick
+    def _tick(self):
+    
+KeyboardInterrupt
+
+--- 2026-12-03 11:49:22 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2756, in _tick
+    def _tick(self):
+    
+KeyboardInterrupt
+
+--- 2026-12-03 13:29:05 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2756, in _tick
+    def _tick(self):
+    
+KeyboardInterrupt
+
+--- 2026-12-05 11:25:10 ---
+Traceback (most recent call last):
+  File "C:\Users\Dell 5410\Downloads\VaxTrack_Project_Group4_BIT1102\main.py", line 2756, in _tick
+    def _tick(self):
+    
+KeyboardInterrupt

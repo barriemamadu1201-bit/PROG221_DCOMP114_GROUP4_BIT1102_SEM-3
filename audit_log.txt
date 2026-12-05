@@ -1,0 +1,44 @@
+2026-11-25 | admin (admin) | Send Reminder | P-10 BCG None
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=True
+2026-11-25 | admin (admin) | Toggle Offline | offline=True
+2026-11-25 | admin (admin) | Toggle Offline | offline=False
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=False
+2026-11-25 | admin (admin) | Toggle Offline | offline=True
+2026-11-25 | nurse1 (nurse) | Toggle Offline | offline=True
+2026-11-25 | admin (admin) | Toggle Offline | offline=True
+2026-11-25 | admin (admin) | Call Parent | P-10
+2026-11-25 | admin (admin) | Call Parent | P-10
+2026-11-25 | admin (admin) | Export PDF | report
+2026-11-25 | admin (admin) | Export CSV | vaxtrack_report.csv
+2026-11-25 | admin (admin) | Export CSV | vaxtrack_report.csv
+2026-11-25 | admin (admin) | Upload Photo | photos/patient_Mamadu_Barrie_7673.jpg
+2026-11-25 | admin (admin) | Add Patient | Mamadu Barrie Photo=Yes
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=True
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=False
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=True
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=False
+2026-11-25 | admin (admin) | Toggle Offline | offline=True
+2026-11-25 | admin (admin) | Print Card | P-4
+2026-11-25 | admin (admin) | Record Vaccination | P-8 BCG Dose 1 Next None
+2026-11-25 | admin (admin) | Restock | BCG +20 = 69
+2026-11-25 | admin (admin) | Export CSV | vaxtrack_report.csv
+2026-11-25 | admin (admin) | Export PDF | report
+2026-11-25 | admin (admin) | Call Parent | P-10
+2026-11-25 | admin (admin) | Send Reminder | P-10 BCG None
+2026-11-25 | admin (admin) | Send Reminder | P-10 BCG None
+2026-11-25 | admin (admin) | Update Patient | ID 16 Mahid Barrie
+2026-11-25 | admin (admin) | Send Reminder | P-10 BCG None
+2026-11-25 | admin (admin) | Call Parent | P-10
+2026-11-25 | admin (admin) | Call Parent | P-10
+2026-11-25 | admin (admin) | Upload Photo | photos/patient_Mahid_Barrie_4890.jpg
+2026-11-25 | admin (admin) | Upload Photo | photos/patient_Mahid_Barrie_8969.jpg
+2026-11-25 | admin (admin) | Upload Photo | photos/patient_Mahid_Barrie_1975.jpg
+2026-11-25 | admin (admin) | Add Patient | John Kamara Photo=Yes
+2026-11-25 | admin (admin) | Print Card | P-5
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=True
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=False
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=True
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=False
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=True
+2026-11-25 | admin (admin) | Toggle Dark Mode | dark=False
+2026-11-25 | admin (admin) | Record Vaccination | P-4 Yellow Fever Dose 1 Next None
