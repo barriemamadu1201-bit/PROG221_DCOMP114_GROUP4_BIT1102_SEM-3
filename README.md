@@ -47,6 +47,12 @@ VaxTrack helps clinic staff register patients, record vaccine doses, follow up o
 **Settings/ Clinic Profile DashBoard**
 <img width="1366" height="768" alt="Screenshot 2026-12-05 105301" src="https://github.com/user-attachments/assets/5ae2b767-6aab-42e4-8872-6ffeb2834338" />
 
+**Database**
+<img width="1366" height="768" alt="Screenshot 2026-12-10 185719" src="https://github.com/user-attachments/assets/6c7fb5e9-6b16-4b2d-a769-2a2f4a79e4d9" />
+
+**Code**
+<img width="1366" height="768" alt="Screenshot 2026-12-10 190138" src="https://github.com/user-attachments/assets/2a350aef-71af-4d55-b7d7-bdde0911532b" />
+
 ## Technology
 
 | Layer | Technology | Used for |
